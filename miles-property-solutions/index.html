@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Miles Property Solutions, LLC</title>
+<meta name="claude:search" content="A website preview for a family-owned remodeling, property maintenance and lawn care company in Middle Tennessee. Visitors tap rooms and parts of an illustrated house and yard to say what they want done, then send a project request. Purple, black and light gray branding over a rustic wood hero, with reviews, team, process steps and an owners' view of pending requests and reviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f1ee,#131015);--paper:light-dark(#fff,#1d1921);--gray:light-dark(#e6e6e6,#28232d);
+--ink:light-dark(#19151c,#efeaf3);--sub:light-dark(#5b5560,#b5adbb);--line:light-dark(#d9d4dd,#3a3340);
+--purple:#4f2466;--purple-ink:light-dark(#4f2466,#c9a4e6);--purple-soft:light-dark(#efe7f5,#2c2036);
+--black:#141114;--wood:#5b3d26;--ok:light-dark(#1d6b3a,#7fd39c);
+--head:"Cinzel","Trajan Pro",Georgia,serif;--r:14px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,44px)}
+p{margin:0}
+a{color:var(--purple-ink)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #b98ad9;outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:999px;border:2px solid transparent;font-weight:700;text-decoration:none;cursor:pointer;background:var(--purple);color:#fff}
+.btn:hover{background:#3d1a50}
+.btn.light{background:#fff;color:var(--black)}
+.btn.light:hover{background:#e6e6e6}
+.btn.ghost{background:transparent;border-color:currentColor;color:inherit}
+.btn.ghost:hover{background:rgb(127 127 127/.12)}
+.ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:var(--black);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.brand svg{width:44px;height:44px;flex:none}
+.brand b{font-family:var(--head);font-size:18px;line-height:1.05;letter-spacing:.02em}
+.brand small{display:block;font-family:var(--head);font-size:12px;opacity:.75}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{color:#ddd;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600}
+.nav a:hover{background:rgb(255 255 255/.1);color:#fff}
+.top .btn{min-height:44px;padding:8px 16px}
+@media(max-width:900px){.nav{display:none}.top .btn{margin-left:auto}}
+@media(max-width:420px){.brand small{display:none}.top .btn .t{display:none}}
+
+/* hero on wood */
+.hero{color:#fff;background:
+ linear-gradient(100deg,rgb(18 12 20/.92) 0%,rgb(30 18 36/.82) 45%,rgb(30 18 36/.35) 100%),
+ repeating-linear-gradient(90deg,transparent 0 118px,rgb(0 0 0/.35) 118px 120px),
+ repeating-linear-gradient(0deg,#6a4529 0 21px,#5a3a22 21px 23px,#74502f 23px 44px,#4f331f 44px 46px,#65432a 46px 67px,#3e2818 67px 69px);
+ padding:clamp(36px,6vw,72px) 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,54px)}
+.hero p.lead{font-size:clamp(18px,2vw,21px);margin-top:18px;color:#e9e2ee;max-width:34em}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:26px;color:#d8cfe0;font-weight:600}
+.trust span{display:inline-flex;align-items:center;gap:8px}
+.stage{background:var(--gray);color:var(--ink);border-radius:20px;padding:clamp(12px,2vw,22px);box-shadow:0 30px 60px -30px #000}
+.stage h2{font-size:22px;text-align:center;margin-bottom:4px}
+.stage p{text-align:center;color:var(--sub);font-size:15px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* house drawing */
+.house{width:100%;height:auto;display:block;margin-top:8px}
+.house .sky{fill:light-dark(#dfe7ee,#1b2430)}
+.house .grass{fill:light-dark(#7aa35a,#3e5a2e)}
+.house .roof{fill:var(--black)}
+.house .wall{fill:light-dark(#fbfaf8,#2c2732);stroke:var(--black);stroke-width:3}
+.house .line{fill:none;stroke:light-dark(#3a3340,#cfc6d6);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+.house .wood{fill:#8a5a34}
+.house .leaf{fill:light-dark(#3f7a3a,#4f8f48)}
+.house .brick{fill:light-dark(#b9b3bd,#3a3340)}
+.zone{cursor:pointer}
+.zone .hit{fill:transparent;transition:fill .2s}
+.zone:hover .hit{fill:rgb(79 36 102/.12)}
+.zone.on .hit{fill:rgb(79 36 102/.28)}
+.zone .dot{fill:#fff;stroke:var(--purple);stroke-width:3}
+.zone .plus{stroke:var(--purple);stroke-width:3;stroke-linecap:round}
+.zone.on .dot{fill:var(--purple)}
+.zone.on .plus{stroke:#fff}
+.zone text{font:700 13px "Source Sans 3",sans-serif;fill:var(--ink);paint-order:stroke;stroke:light-dark(#fff,#1d1921);stroke-width:4px;pointer-events:none}
+
+/* pages */
+.page{display:none}
+body[data-page=home] .page[data-p=home],body[data-page=project] .page[data-p=project],body[data-page=about] .page[data-p=about],body[data-page=reviews] .page[data-p=reviews]{display:block}
+.nav a[aria-current=page]{background:var(--purple);color:#fff}
+@media(max-width:900px){.top .wrap{flex-wrap:wrap;row-gap:0}.nav{display:flex;order:3;width:100%;margin:0 -8px;overflow-x:auto;padding-bottom:8px}.nav a{flex:none;font-size:15px}}
+.phead{color:#fff;padding:clamp(32px,5vw,56px) 0;background:linear-gradient(100deg,rgb(18 12 20/.92),rgb(30 18 36/.6)),repeating-linear-gradient(90deg,transparent 0 118px,rgb(0 0 0/.35) 118px 120px),repeating-linear-gradient(0deg,#6a4529 0 21px,#5a3a22 21px 23px,#74502f 23px 44px,#4f331f 44px 46px,#65432a 46px 67px,#3e2818 67px 69px)}
+.phead h1{font-size:clamp(32px,4.5vw,50px)}
+.phead p{margin-top:12px;font-size:19px;color:#e9e2ee;max-width:40em}
+.logopanel{display:grid;place-items:center}
+.biglogo{width:100%;max-width:520px;height:auto;border-radius:6px;box-shadow:0 30px 60px -30px #000}
+.biglogo .lt{font:700 22px var(--head);fill:#141114}
+.alt{background:var(--paper)}
+.svcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:28px}
+.svc{display:grid;gap:8px;align-content:start;background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--purple);border-radius:var(--r);padding:22px;color:var(--ink);text-decoration:none}
+.svc:hover{border-color:var(--purple-ink)}
+.svc b{font-family:var(--head);font-size:21px;line-height:1.15}
+.svc span{color:var(--sub)}
+.svc i{font-style:normal;font-weight:700;color:var(--purple-ink);display:inline-flex;align-items:center;gap:6px;margin-top:6px}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.pleft{display:grid;gap:22px}
+@media(max-width:860px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.story{max-width:46em;display:grid;gap:14px}
+.story p{color:var(--sub);font-size:18px}
+/* builder */
+.band{padding:clamp(48px,7vw,88px) 0}
+.builder{background:var(--paper);border-bottom:1px solid var(--line)}
+.reviews .bhead h2{color:#fff}
+.bhead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:24px}
+.bhead p{color:var(--sub);max-width:36em}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);font-weight:650;cursor:pointer}
+.chip:hover{border-color:var(--purple-ink)}
+.chip[aria-pressed=true]{background:var(--purple);border-color:var(--purple);color:#fff}
+.chip.other{border-style:dashed;border-color:var(--purple-ink);color:var(--purple-ink)}
+.chip.other[aria-pressed=true]{color:#fff;border-style:solid}
+.bgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:28px;align-items:start}
+@media(max-width:860px){.bgrid{grid-template-columns:minmax(0,1fr)}}
+.jobs{display:grid;gap:18px}
+.jobs fieldset{border:1px solid var(--line);border-radius:var(--r);padding:16px 18px 18px;margin:0}
+.jobs legend{font-family:var(--head);font-weight:700;font-size:18px;padding:0 6px}
+.jobs .chip{min-height:42px;font-size:15px}
+.jrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,230px);gap:18px;align-items:start}
+@media(max-width:700px){.jrow{grid-template-columns:minmax(0,1fr)}}
+.work h4{font:700 13px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--sub);margin:0 0 8px}
+.wgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.wgrid button{padding:0;border:0;border-radius:6px;overflow:hidden;cursor:zoom-in;aspect-ratio:1;background:var(--line)}
+.wgrid button:first-child:last-child{grid-column:span 2;aspect-ratio:4/3}
+.wgrid img{width:100%;height:100%;object-fit:cover;display:block}
+.wgrid button:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+.wsoon{border:2px dashed var(--line);border-radius:6px;padding:16px;color:var(--sub);font-size:15px;text-align:center}
+#lb{border:0;padding:0;border-radius:var(--r);max-width:min(92vw,820px);background:var(--paper);color:var(--ink)}
+#lb::backdrop{background:rgb(10 8 12/.8)}
+#lb img{display:block;width:100%;max-height:75vh;object-fit:contain;background:#000}
+#lb .lbbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px}
+#lb p{margin:0}
+.empty{border:2px dashed var(--line);border-radius:var(--r);padding:28px;text-align:center;color:var(--sub)}
+.otherbox textarea{width:100%}
+.sum{background:var(--black);color:#fff;border-radius:18px;padding:clamp(20px,3vw,30px);position:sticky;top:90px}
+.sum h3{font-size:22px}
+.sum ul{list-style:none;padding:0;margin:14px 0 20px;display:grid;gap:10px}
+.sum li{border-bottom:1px solid rgb(255 255 255/.15);padding-bottom:10px}
+.sum li b{display:block;color:#d8b9ee}
+.sum .none{color:#bbb}
+.sum .btn{width:100%}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:28px;background:var(--line);border-radius:var(--r);overflow:hidden}
+.steps div{background:var(--bg);padding:24px}
+.steps b{font-family:var(--head);font-size:24px;color:var(--purple-ink);display:block;margin-bottom:8px}
+.steps p{color:var(--sub)}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* reviews */
+.reviews{background:var(--purple);color:#fff}
+.reviews .bhead p{color:#e3d4ee}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.rev{background:rgb(255 255 255/.08);border:1px solid rgb(255 255 255/.18);border-radius:var(--r);padding:22px;display:grid;gap:10px;align-content:start}
+.rev .who{font-family:var(--head);font-weight:700;font-size:20px}
+.rev .job{font-size:14px;color:#d8c4e6;font-weight:600}
+.stars{color:#ffd56b;letter-spacing:2px}
+.revnote{margin-top:16px;color:#d8c4e6;font-size:14px}
+.reviews .btn.light{color:var(--purple)}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:28px}
+.person{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.person .av{width:56px;height:56px;border-radius:50%;background:var(--purple);color:#fff;display:grid;place-items:center;font-family:var(--head);font-weight:700;font-size:20px;margin-bottom:12px}
+.person b{font-family:var(--head);font-size:20px;display:block}
+.person span{color:var(--sub)}
+
+/* request form */
+.req{background:var(--gray)}
+.rgrid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.rgrid2{grid-template-columns:minmax(0,1fr)}}
+.contact{display:grid;gap:14px;margin-top:22px}
+.contact a,.contact div{display:flex;align-items:center;gap:12px;font-weight:700;font-size:19px;color:var(--ink);text-decoration:none}
+.contact small{display:block;font-weight:400;font-size:14px;color:var(--sub)}
+form.card{background:var(--paper);border-radius:20px;padding:clamp(20px,3vw,34px);display:grid;gap:16px;box-shadow:0 20px 50px -30px rgb(0 0 0/.5)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
+label.f{display:grid;gap:6px;font-weight:650;font-size:15px}
+label.f em{font-style:normal;font-weight:400;color:var(--sub)}
+input[type=text],input[type=tel],input[type=email],textarea,select{width:100%;min-height:48px;padding:10px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px}
+textarea{min-height:96px;resize:vertical}
+fieldset.radios{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+fieldset.radios legend{font-weight:650;font-size:15px;margin-bottom:6px;width:100%}
+.rd{position:relative}
+.rd input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.rd span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);font-weight:600;font-size:15px}
+.rd input:checked+span{background:var(--purple);border-color:var(--purple);color:#fff}
+.rd input:focus-visible+span{outline:3px solid #b98ad9;outline-offset:2px}
+.picked{display:flex;flex-wrap:wrap;gap:6px}
+.picked span{background:var(--purple-soft);color:var(--purple-ink);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:650}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px}
+.thumbs img{width:64px;height:64px;object-fit:cover;border-radius:8px}
+.err{color:light-dark(#a3122a,#ff8a9a);font-size:14px;font-weight:600}
+.note{font-size:14px;color:var(--sub)}
+.done{background:var(--paper);border-radius:20px;padding:clamp(20px,3vw,34px);display:grid;gap:14px;border:2px solid var(--ok)}
+.done h3{font-size:24px;color:var(--ok)}
+.done pre{white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:14px;font:14px/1.5 ui-monospace,Menlo,monospace;margin:0}
+
+/* footer */
+.foot{background:var(--black);color:#cfc8d4;padding:40px 0}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.foot a{color:#fff}
+.foot .owner{background:none;border:0;color:#9d94a3;text-decoration:underline;cursor:pointer;font-size:14px;padding:10px 0}
+
+/* owners view */
+#owners{display:none;padding:28px 0 60px}
+body.owners #site{display:none}
+body.owners #owners{display:block}
+.obar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.obar h1{font-size:clamp(26px,3.5vw,36px)}
+.pv{background:var(--purple-soft);color:var(--purple-ink);border-radius:10px;padding:10px 14px;font-size:15px;font-weight:600;margin-bottom:18px}
+.tabs{display:flex;gap:6px;overflow-x:auto;border-bottom:2px solid var(--line);margin-bottom:20px}
+.tab{flex:none;min-height:46px;padding:8px 16px;border:0;background:none;font-weight:700;color:var(--sub);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px}
+.tab[aria-selected=true]{color:var(--purple-ink);border-color:var(--purple-ink)}
+.tab .n{display:inline-block;min-width:24px;padding:0 7px;margin-left:6px;border-radius:999px;background:var(--gray);font-size:13px}
+.olist{display:grid;gap:14px}
+.ocard{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:grid;gap:10px}
+.ohead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline}
+.ohead b{font-family:var(--head);font-size:20px}
+.ohead small{color:var(--sub)}
+.ometa{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--sub);font-size:15px}
+.ometa a{font-weight:700}
+.orow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.orow select{width:auto;min-height:44px}
+.orow textarea{min-height:60px}
+.sample{font-size:12px;font-weight:700;color:var(--sub);background:var(--gray);border-radius:6px;padding:2px 8px}
+.tgl{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:15px;cursor:pointer}
+.tgl input{width:20px;height:20px;accent-color:var(--purple)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Miles Property Solutions, home">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" fill="#141114"/><polygon points="0,0 60,0 60,60 44,10 30,42 16,10 0,60" fill="#4f2466"/><polyline points="2,60 16,10 30,42 44,10 58,60" fill="none" stroke="#e6e6e6" stroke-width="7" stroke-linejoin="miter"/></svg>
+      <span><b>Miles Property<br>Solutions</b><small>LLC · Lebanon, TN</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#home" data-nav="home">Home</a><a href="#project" data-nav="project">What you want done</a><a href="#about" data-nav="about">About us</a><a href="#reviews" data-nav="reviews">Reviews</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="tel:+16157144309"><svg class="ico" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="t">615.714.4309</span></a>
+  </div>
+</header>
+
+<dialog id="lb" aria-label="Project photo"><img alt=""><div class="lbbar"><p></p><form method="dialog"><button class="btn" type="submit">Close</button></form></div></dialog>
+<div id="site">
+<div class="page" data-p="home">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>We bring ideas to life. We'd love to do it for you.</h1>
+      <p class="lead">Interior and exterior remodeling, property maintenance, landscaping and routine lawn care, from a family-owned team in Lebanon.</p>
+      <div class="acts">
+        <a class="btn light" href="#project">Start a project</a>
+        <a class="btn ghost" href="#reviews">Read reviews</a>
+      </div>
+      <div class="trust"><span><svg class="ico" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Serving all of Middle Tennessee</span><span><svg class="ico" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>We stand behind our work</span></div>
+    </div>
+    <div class="logopanel"><svg viewBox="0 0 330 110" class="biglogo" role="img" aria-label="Miles Property Solutions, LLC">
+  <rect width="330" height="110" fill="#e6e6e6"/><rect width="110" height="110" fill="#141114"/>
+  <polygon points="0,0 110,0 110,110 81,18 55,77 29,18 0,110" fill="#4f2466"/>
+  <polyline points="4,110 29,18 55,77 81,18 106,110" fill="none" stroke="#e6e6e6" stroke-width="12"/>
+  <text x="124" y="40" class="lt">Miles</text><text x="124" y="68" class="lt">Property</text><text x="124" y="96" class="lt">Solutions, LLC</text></svg></div>
+  </div>
+</section>
+<section class="band" aria-labelledby="svc-h">
+  <div class="wrap">
+    <h2 id="svc-h">What we do</h2>
+    <div class="svcs">
+      <a class="svc" href="#project" data-pre="kitchen,bath,bedroom,living"><b>Inside remodeling</b><span>Kitchens, bathrooms, closets, floors, paint and lighting</span><i>Pick your rooms <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+      <a class="svc" href="#project" data-pre="exterior,outdoor"><b>Outside and outdoor living</b><span>Painted brick and siding, shutters, decks, porches and patios</span><i>Pick your project <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+      <a class="svc" href="#project" data-pre="lawn"><b>Lawn care and landscaping</b><span>Routine mowing, beds, mulch and seasonal cleanup</span><i>Pick your yard work <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+      <a class="svc" href="#project" data-pre="upkeep"><b>Property maintenance</b><span>Repairs, rental turnovers and regular upkeep visits</span><i>Pick your repairs <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+    </div>
+  </div>
+</section>
+<section class="band alt" aria-labelledby="proc-h">
+  <div class="wrap">
+    <h2 id="proc-h">Design. Refine. Execute. Warranty.</h2>
+    <div class="steps">
+      <div><b>Design</b><p>Your ideas meet our experience. We walk the space with you and sketch out what it could be.</p></div>
+      <div><b>Refine</b><p>We share our first thoughts, take your feedback and give you what you need to decide.</p></div>
+      <div><b>Execute</b><p>We build it and keep you updated the whole way through.</p></div>
+      <div><b>Warranty</b><p>We stand behind our work. Your satisfaction comes first.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band reviews" aria-labelledby="rt-h">
+  <div class="wrap">
+    <div class="bhead"><h2 id="rt-h">What our clients say</h2><a class="btn light" href="#reviews">Read all reviews</a></div>
+    <div class="rgrid" id="revteaser"></div>
+  </div>
+</section>
+</div>
+
+<div class="page" data-p="project">
+<header class="phead"><div class="wrap"><h1>What do you want done?</h1><p>Tap any part of the house or yard, then pick the jobs that fit. You'll see some of our work in that room beside your choices.</p></div></header>
+<section class="band builder" aria-label="Build your project">
+  <div class="wrap pgrid">
+    <div class="pleft">
+      <div class="stage"><svg class="house" id="house" viewBox="0 0 720 440" role="group" aria-label="House and yard. Use the buttons below the picture to choose.">
+        <rect class="sky" width="720" height="440" rx="14"/>
+        <path class="grass" d="M0 376H720V426a14 14 0 0 1-14 14H14A14 14 0 0 1 0 426Z"/>
+        <!-- exterior: roof and outside walls -->
+        <g class="zone" data-a="exterior">
+          <path class="roof" d="M168 156 360 42 552 156Z"/>
+          <rect class="hit" x="168" y="42" width="384" height="114"/>
+          <rect class="brick" x="186" y="150" width="348" height="8"/>
+          <circle class="dot" cx="360" cy="112" r="15"/><path class="plus" d="M353 112h14M360 105v14"/>
+          <text x="384" y="117">Exterior</text>
+        </g>
+        <rect class="wall" x="186" y="156" width="348" height="222"/>
+        <path class="line" d="M186 266H534M360 156V378"/>
+        <g class="zone" data-a="bath">
+          <rect class="hit" x="188" y="158" width="170" height="106"/>
+          <rect class="line" x="200" y="222" width="80" height="32" rx="10"/>
+          <path class="line" d="M208 222v-34h12M300 228h34v8a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14z"/>
+          <rect class="line" x="300" y="178" width="30" height="24" rx="3"/>
+          <circle class="dot" cx="236" cy="184" r="15"/><path class="plus" d="M229 184h14M236 177v14"/>
+          <text x="256" y="189">Bathroom</text>
+        </g>
+        <g class="zone" data-a="bedroom">
+          <rect class="hit" x="362" y="158" width="170" height="106"/>
+          <rect class="line" x="376" y="226" width="92" height="28" rx="4"/>
+          <rect class="line" x="378" y="216" width="26" height="12" rx="4"/>
+          <rect class="line" x="488" y="176" width="32" height="78" rx="2"/>
+          <path class="line" d="M504 176v78M498 212v8M510 212v8"/>
+          <circle class="dot" cx="400" cy="184" r="15"/><path class="plus" d="M393 184h14M400 177v14"/>
+          <text x="420" y="189">Bedroom</text>
+        </g>
+        <g class="zone" data-a="kitchen">
+          <rect class="hit" x="188" y="268" width="170" height="108"/>
+          <rect class="line" x="200" y="280" width="64" height="24" rx="2"/>
+          <path class="line" d="M194 330H352M198 330v42h150v-42M272 338v34M292 330v-16h12v6"/>
+          <circle class="dot" cx="322" cy="292" r="15"/><path class="plus" d="M315 292h14M322 285v14"/>
+          <text x="210" y="322">Kitchen</text>
+        </g>
+        <g class="zone" data-a="living">
+          <rect class="hit" x="362" y="268" width="170" height="108"/>
+          <circle class="line" cx="446" cy="290" r="7"/><path class="line" d="M446 268v15"/>
+          <rect class="line" x="384" y="330" width="96" height="14" rx="5"/>
+          <rect class="line" x="378" y="342" width="108" height="28" rx="6"/>
+          <circle class="dot" cx="508" cy="296" r="15"/><path class="plus" d="M501 296h14M508 289v14"/>
+          <text x="384" y="318">Living areas</text>
+        </g>
+        <!-- deck / porch on the left -->
+        <g class="zone" data-a="outdoor">
+          <rect class="hit" x="40" y="262" width="144" height="118"/>
+          <rect class="wood" x="44" y="352" width="142" height="12"/>
+          <path class="line" d="M50 352V312M84 352V312M118 352V312M152 352V312M46 312H186M46 326H186M56 364v14M176 364v14"/>
+          <rect class="line" x="70" y="290" width="40" height="20" rx="4"/>
+          <circle class="dot" cx="112" cy="276" r="15"/><path class="plus" d="M105 276h14M112 269v14"/>
+          <text x="52" y="254">Deck &amp; patio</text>
+        </g>
+        <!-- yard on the right -->
+        <g class="zone" data-a="lawn">
+          <rect class="hit" x="540" y="196" width="176" height="236"/>
+          <path class="wood" d="M618 378v-60h10v60z"/>
+          <circle class="leaf" cx="623" cy="292" r="40"/><circle class="leaf" cx="596" cy="314" r="24"/><circle class="leaf" cx="652" cy="312" r="26"/>
+          <path class="line" d="M552 398h150M560 414h134" stroke-dasharray="10 8"/>
+          <ellipse class="leaf" cx="566" cy="372" rx="20" ry="10"/><ellipse class="leaf" cx="690" cy="372" rx="18" ry="9"/>
+          <circle class="dot" cx="666" cy="236" r="15"/><path class="plus" d="M659 236h14M666 229v14"/>
+          <text x="560" y="230">Lawn &amp; yard</text>
+        </g>
+      </svg></div>
+      <div class="chips" id="areas" role="group" aria-label="Areas"></div>
+      <div class="jobs" id="jobs" aria-live="polite"></div>
+    </div>
+    <aside class="sum" aria-live="polite">
+      <h3>Your project</h3>
+      <ul id="sumlist"></ul>
+      <a class="btn light" href="#contact" id="tofrm">Send this to Jessie and Chris</a>
+    </aside>
+  </div>
+</section>
+</div>
+
+<div class="page" data-p="about">
+<header class="phead"><div class="wrap"><h1>About us</h1><p>A family-owned business from Lebanon, Tennessee, serving all of Middle Tennessee.</p></div></header>
+<section class="band" aria-labelledby="team-h">
+  <div class="wrap">
+    <div class="story">
+      <h2 id="team-h">The same people from start to finish</h2>
+      <p>You'll work with the same family from the first walk-through to the last coat of paint. Jessie and Chris run every job and answer your calls themselves, with help from Hayden on design and Staci in the office.</p>
+    </div>
+    <div class="team">
+      <div class="person"><div class="av">J</div><b>Jessie</b><span>Runs day-to-day work and is your main contact</span></div>
+      <div class="person"><div class="av">C</div><b>Chris</b><span>Runs day-to-day work and is your main contact</span></div>
+      <div class="person"><div class="av">H</div><b>Hayden</b><span>Design consultant who helps with the look and finishes</span></div>
+      <div class="person"><div class="av">S</div><b>Staci</b><span>Keeps the office running behind the scenes</span></div>
+    </div>
+  </div>
+</section>
+<section class="band alt" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h">How we work</h2>
+    <div class="steps">
+      <div><b>Design</b><p>Your ideas meet our experience.</p></div>
+      <div><b>Refine</b><p>We take your feedback and help you decide.</p></div>
+      <div><b>Execute</b><p>We build it and keep you updated.</p></div>
+      <div><b>Warranty</b><p>We stand behind our work.</p></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<div class="page" data-p="reviews">
+<header class="phead"><div class="wrap"><h1>Reviews</h1><p>Here's what former clients say. We're glad to put you in touch with any of them if you'd like to hear more.</p></div></header>
+<section class="band reviews" aria-label="All reviews">
+  <div class="wrap">
+    <div class="bhead"><p></p><button class="btn light" type="button" id="openrev">Leave a review</button></div>
+    <form class="card" id="revform" hidden style="margin-bottom:20px;color:var(--ink)">
+      <h3 style="font-size:22px">Leave a review</h3>
+      <div class="two">
+        <label class="f">Your first name<input type="text" name="name" autocomplete="given-name" required></label>
+        <label class="f">What we did for you<input type="text" name="job" placeholder="Kitchen remodel"></label>
+      </div>
+      <fieldset class="radios" id="starpick"><legend>Stars</legend></fieldset>
+      <label class="f">Your review<textarea name="text" required></textarea></label>
+      <p class="note">Jessie and Chris read every review before it shows here.</p>
+      <div class="orow"><button class="btn" type="submit">Send review</button><button class="btn ghost" type="button" id="closerev">Cancel</button></div>
+    </form>
+    <div class="rgrid" id="revlist"></div>
+  </div>
+</section>
+</div>
+
+<section class="band req" id="contact" aria-labelledby="req-h">
+  <div class="wrap rgrid2">
+    <div>
+      <h2 id="req-h">Contact us</h2>
+      <p style="margin-top:12px;color:var(--sub)">Tell us about your project. It goes straight to Jessie and Chris by text and email. They'll get back to you to set up a time to look.</p>
+      <div class="contact">
+        <a href="tel:+16157144309"><svg class="ico" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>615.714.4309<small>Call or text</small></span></a>
+        <a href="mailto:milespropertysolutions@gmail.com"><svg class="ico" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span>milespropertysolutions@gmail.com<small>Email</small></span></a>
+        <a href="http://facebook.com/MilesPropertySolutionsLLC/"><svg class="ico" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg><span>Facebook<small>Miles Property Solutions LLC</small></span></a>
+        <div><svg class="ico" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Serving all of Middle Tennessee<small>Based in Lebanon, TN</small></span></div>
+      </div>
+    </div>
+    <div id="formwrap">
+      <form class="card" id="reqform" novalidate>
+        <div class="two">
+          <label class="f">Your name<input type="text" name="name" autocomplete="name" required></label>
+          <label class="f">Phone<input type="tel" name="phone" autocomplete="tel" inputmode="tel" required></label>
+        </div>
+        <div class="two">
+          <label class="f">Email <em>(optional)</em><input type="email" name="email" autocomplete="email"></label>
+          <label class="f">Town or address<input type="text" name="town" autocomplete="address-level2" placeholder="Lebanon"></label>
+        </div>
+        <div class="f" style="display:grid;gap:6px"><span style="font-weight:650;font-size:15px">What you picked</span><div class="picked" id="picked"></div></div>
+        <label class="f">What do you want done?<textarea name="details" id="details" placeholder="A few words about the job, sizes, colors, anything you have in mind"></textarea></label>
+        <fieldset class="radios"><legend>When</legend>
+          <label class="rd"><input type="radio" name="when" value="As soon as possible" checked><span>As soon as possible</span></label>
+          <label class="rd"><input type="radio" name="when" value="In the next few months"><span>Next few months</span></label>
+          <label class="rd"><input type="radio" name="when" value="Just getting ideas"><span>Just getting ideas</span></label>
+        </fieldset>
+        <fieldset class="radios"><legend>Best way to reach you</legend>
+          <label class="rd"><input type="radio" name="via" value="Call" checked><span>Call</span></label>
+          <label class="rd"><input type="radio" name="via" value="Text"><span>Text</span></label>
+          <label class="rd"><input type="radio" name="via" value="Email"><span>Email</span></label>
+        </fieldset>
+        <label class="f">Photos of the space <em>(optional)</em><input type="file" name="photos" id="photos" accept="image/*" multiple></label>
+        <div class="thumbs" id="thumbs"></div>
+        <p class="err" id="ferr" hidden></p>
+        <button class="btn" type="submit" style="width:100%">Send my request</button>
+        <p class="note">No cost to ask. We only use your details to get back to you about this project.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</div>
+
+<section id="owners" aria-labelledby="own-h">
+  <div class="wrap">
+    <div class="obar">
+      <h1 id="own-h">Owners' view</h1>
+      <a class="btn ghost" href="#home" id="backsite">Back to the website</a>
+    </div>
+    <p class="pv">Preview: on the live site this page sits behind a sign-in on your server, and every new request also texts and emails you. Here it keeps what you send from this browser, plus a few sample requests.</p>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div id="opanel"></div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div><b style="font-family:var(--head);color:#fff;font-size:18px">Miles Property Solutions, LLC</b><br>615.714.4309 · <a href="mailto:milespropertysolutions@gmail.com">milespropertysolutions@gmail.com</a><br>Serving all of Middle Tennessee</div>
+    <button class="owner" type="button" id="toowners">Owners' view (preview)</button>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mem={};
+const load=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return mem[k]??d}};
+const save=(k,v)=>{mem[k]=v;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+
+const AREAS=[
+ {id:'kitchen',name:'Kitchen',jobs:['Full kitchen remodel','Cabinets','Countertops','Backsplash or tile','Sink, faucet or lighting','Flooring']},
+ {id:'bath',name:'Bathroom',jobs:['Full bath remodel','Walk-in shower or tub','Vanity and fixtures','Tile or flooring','Lighting']},
+ {id:'bedroom',name:'Bedrooms & closets',jobs:['Walk-in closet','Built-ins and shelving','Paint and trim','Flooring']},
+ {id:'living',name:'Living areas',jobs:['Paint and drywall','Flooring','Move or add light fixtures','Trim and doors','Open up a wall']},
+ {id:'exterior',name:'Exterior',jobs:['Paint brick or siding','Shutters and trim','Front door and entry','Outside repairs']},
+ {id:'outdoor',name:'Deck & patio',jobs:['Deck or porch','Patio or outdoor living space','Fence','Pergola or cover']},
+ {id:'lawn',name:'Lawn & yard',jobs:['Routine lawn care','Landscaping and beds','Mulch and cleanup','Seasonal cleanup']},
+ {id:'upkeep',name:'Repairs & upkeep',jobs:['Repairs around the house','Rental or turnover work','Regular upkeep visits']}
+];
+const byId=Object.fromEntries(AREAS.map(a=>[a.id,a]));
+const S={on:new Set(),jobs:{},other:false,otherText:''};
+
+function renderAreas(){
+  $('#areas').innerHTML=AREAS.map(a=>`<button type="button" class="chip" data-a="${a.id}" aria-pressed="${S.on.has(a.id)}">${a.name}</button>`).join('')+
+   `<button type="button" class="chip other" data-a="other" aria-pressed="${S.other}">Something else? Tell us what you want</button>`;
+  document.querySelectorAll('#house .zone').forEach(g=>g.classList.toggle('on',S.on.has(g.dataset.a)));
+}
+const WORK={
+  bath:[['master-bath','Master bath with a walk-in shower and a soaking tub'],['shower-before-after','Shower before and after: a double walk-in with a pebble floor'],['marble-shower','Marble-look tile shower with built-in niches'],['tile-shower','Tile shower with a corner bench and pebble floor']],
+  living:[['fireplace','Fireplace before and after: whitewashed brick and a rustic mantel']],
+  exterior:[['exterior-paint','Painted brick and new shutters, before and after']],
+  outdoor:[['deck','Covered deck with cable railing'],['shed','Shed with a fenced run']],
+  lawn:[['exterior-paint','New shrubs and beds along the front of a home']]
+};
+function workHtml(id){const w=WORK[id];
+  if(!w)return `<div class="work"><h4>Some of our work</h4><div class="wsoon">Photos of our ${esc(byId[id].name.toLowerCase())} work are coming soon.</div></div>`;
+  return `<div class="work"><h4>Some of our work</h4><div class="wgrid">${w.map(([f,c])=>`<button type="button" data-img="${f}" data-cap="${esc(c)}" aria-label="View photo: ${esc(c)}"><img src="work/${f}.jpg" alt="${esc(c)}" loading="lazy"></button>`).join('')}</div></div>`}
+function renderJobs(){
+  const parts=[...S.on].map(id=>{const a=byId[id],js=S.jobs[id]||new Set();
+    return `<fieldset><legend>${a.name}</legend><div class="jrow"><div class="chips">${a.jobs.map(j=>`<button type="button" class="chip" data-a="${id}" data-j="${esc(j)}" aria-pressed="${js.has(j)}">${esc(j)}</button>`).join('')}</div>${workHtml(id)}</div></fieldset>`});
+  if(S.other)parts.push(`<fieldset class="otherbox"><legend>What do you want done?</legend><label class="f">Tell us in your own words<textarea id="othertext" placeholder="For example: turn our garage into an office">${esc(S.otherText)}</textarea></label></fieldset>`);
+  $('#jobs').innerHTML=parts.length?parts.join(''):`<div class="empty">Tap the house above or an area here to start. Your picks show up on the right.</div>`;
+}
+function picks(){
+  const out=[...S.on].map(id=>({area:byId[id].name,jobs:[...(S.jobs[id]||[])]}));
+  if(S.other)out.push({area:'Something else',jobs:S.otherText.trim()?[S.otherText.trim()]:[]});
+  return out;
+}
+function renderSum(){
+  const p=picks();
+  $('#sumlist').innerHTML=p.length?p.map(x=>`<li><b>${esc(x.area)}</b>${x.jobs.length?esc(x.jobs.join(', ')):'<span class="none">Any of it, or tell us more</span>'}</li>`).join(''):'<li class="none">Nothing picked yet</li>';
+  $('#picked').innerHTML=p.length?p.map(x=>`<span>${esc(x.area)}${x.jobs.length&&x.area!=='Something else'?': '+esc(x.jobs.join(', ')):''}</span>`).join(''):'<a href="#project">Pick on the house</a>';
+}
+function all(){renderAreas();renderJobs();renderSum()}
+function toggleArea(id){
+  if(id==='other'){S.other=!S.other}else{S.on.has(id)?S.on.delete(id):S.on.add(id)}
+  all();
+}
+$('#areas').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)toggleArea(b.dataset.a)});
+$('#jobs').addEventListener('click',e=>{const w=e.target.closest('[data-img]');if(w){const d=$('#lb');d.querySelector('img').src='work/'+w.dataset.img+'.jpg';d.querySelector('img').alt=w.dataset.cap;d.querySelector('p').textContent=w.dataset.cap;d.showModal();return}const b=e.target.closest('.chip[data-j]');if(!b)return;
+  const s=S.jobs[b.dataset.a]||(S.jobs[b.dataset.a]=new Set());const j=b.dataset.j;s.has(j)?s.delete(j):s.add(j);
+  b.setAttribute('aria-pressed',s.has(j));renderSum()});
+$('#jobs').addEventListener('input',e=>{if(e.target.id==='othertext'){S.otherText=e.target.value;renderSum()}});
+$('#house').addEventListener('click',e=>{const g=e.target.closest('.zone');if(!g)return;
+  if(!S.on.has(g.dataset.a))toggleArea(g.dataset.a);else{S.on.delete(g.dataset.a);all();}
+});
+
+/* reviews */
+const BASE_REVIEWS=[
+ {id:'r1',name:'Monica',job:'Bathroom, closet and exterior on a 1964 home',text:'Monica had the brick and shutters painted, the bathroom redone, a walk-in closet built and light fixtures moved. She left design calls to the team while she was away for two weeks and loved how it came out.',status:'live',fb:true},
+ {id:'r2',name:'Pat',job:'Ongoing projects',text:'Pat calls the crew dependable and friendly, with good ideas, and says they kept the work area tidy and respected the property.',status:'live',fb:true},
+ {id:'r3',name:'Heather',job:'Outdoor living space',text:'Heather says the team listened, brainstormed with her and built an outdoor space that gets compliments all the time. She is ready for the next project.',status:'live',fb:true},
+ {id:'r4',name:'Shelia',job:'Kitchen remodel',text:'Shelia loves the new kitchen Jessie and Chris built and trusts them so much they dog-sat while working. She has already picked next year\'s project.',status:'live',fb:true},
+ {id:'r5',name:'Jan',job:'Work around the house',text:'Jan says Chris and Jessie do excellent work, recommends them for any job and calls them her go-to contractors.',status:'live',fb:true}
+];
+const reviews=()=>{const extra=load('mps-reviews',[]),st=load('mps-revstate',{});return [...BASE_REVIEWS,...extra].map(r=>({...r,...(st[r.id]||{})}))};
+const revCard=r=>`<article class="rev">${r.stars?`<div class="stars" aria-label="${r.stars} stars">${'★'.repeat(r.stars)}</div>`:''}<div class="who">${esc(r.name)}</div><div class="job">${esc(r.job||'')}</div><p>${esc(r.text)}</p></article>`;
+function renderReviews(){const live=reviews().filter(r=>r.status==='live');
+  $('#revlist').innerHTML=live.map(revCard).join('');$('#revteaser').innerHTML=live.slice(0,3).map(revCard).join('')}
+$('#starpick').insertAdjacentHTML('beforeend',[5,4,3,2,1].map(n=>`<label class="rd"><input type="radio" name="stars" value="${n}" ${n===5?'checked':''}><span>${'★'.repeat(n)}</span></label>`).join(''));
+$('#openrev').addEventListener('click',()=>{$('#revform').hidden=false;$('#revform input').focus()});
+$('#closerev').addEventListener('click',()=>{$('#revform').hidden=true});
+$('#revform').addEventListener('submit',e=>{e.preventDefault();const f=e.target;
+  const list=load('mps-reviews',[]);list.push({id:'u'+Date.now(),name:f.name.value.trim(),job:f.job.value.trim(),stars:+f.stars.value,text:f.text.value.trim(),status:'pending',fb:false,at:Date.now()});
+  save('mps-reviews',list);f.reset();f.hidden=true;
+  $('#revthanks')?.remove();
+  $('#revlist').insertAdjacentHTML('afterend','<p class="revnote" id="revthanks">Thank you. Your review goes live once Jessie and Chris have read it.</p>');
+});
+renderReviews();
+
+/* photos */
+let photoNames=[];
+$('#photos').addEventListener('change',e=>{const fs=[...e.target.files].slice(0,8);photoNames=fs.map(f=>f.name);
+  $('#thumbs').innerHTML='';fs.forEach(f=>{const i=new Image();i.alt='';i.src=URL.createObjectURL(f);$('#thumbs').appendChild(i)})});
+
+/* request form */
+$('#reqform').addEventListener('submit',e=>{e.preventDefault();const f=e.target,err=$('#ferr');
+  const name=f.name.value.trim(),phone=f.phone.value.trim(),p=picks(),details=f.details.value.trim();
+  const miss=[];if(!name)miss.push('your name');if(phone.replace(/\D/g,'').length<10)miss.push('a phone number we can call');
+  if(!p.length&&!details)miss.push('what you want done (pick on the house or write it in)');
+  if(miss.length){err.textContent='Please add '+miss.join(' and ')+'.';err.hidden=false;return}
+  err.hidden=true;
+  const r={id:'q'+Date.now(),at:Date.now(),name,phone,email:f.email.value.trim(),town:f.town.value.trim(),picks:p,details,
+    when:f.when.value,via:f.via.value,photos:photoNames.length,status:'new',note:''};
+  const list=load('mps-requests',[]);list.unshift(r);save('mps-requests',list);
+  const what=p.map(x=>x.area+(x.jobs.length?' ('+x.jobs.join(', ')+')':'')).join('; ');
+  const sms=`New request: ${name}, ${phone}${r.town?', '+r.town:''}. Wants: ${what||details}. When: ${r.when}. Reach by: ${r.via}.`;
+  $('#formwrap').innerHTML=`<div class="done" role="status"><h3>Thanks, ${esc(name.split(' ')[0])}. Your request is in.</h3>
+   <p>Jessie and Chris will ${r.via==='Email'?'email':r.via==='Text'?'text':'call'} you to set up a time to look at the job.</p>
+   <p class="note">Preview only: nothing was sent. On the live site this text goes to the owners' phones, with the full details by email:</p>
+   <pre>${esc(sms)}</pre>
+   <div class="orow"><button class="btn" type="button" id="seeown">See it in the owners' view</button></div></div>`;
+  $('#seeown').addEventListener('click',()=>{location.hash='owners'});
+  $('#formwrap').scrollIntoView({block:'start'});
+});
+
+/* owners view */
+const now=Date.now(),H=3600e3;
+const SAMPLES=[
+ {id:'s1',sample:true,at:now-5*H,name:'Dana Whitfield',phone:'(615) 555-0142',email:'dana.w@example.com',town:'Mt. Juliet',picks:[{area:'Kitchen',jobs:['Cabinets','Backsplash or tile']}],details:'Painting the cabinets white and a subway tile backsplash. About 14 feet of counter.',when:'In the next few months',via:'Text',photos:3,status:'new',note:''},
+ {id:'s2',sample:true,at:now-28*H,name:'Robert Haynes',phone:'(615) 555-0187',email:'',town:'Lebanon',picks:[{area:'Lawn & yard',jobs:['Routine lawn care']},{area:'Repairs & upkeep',jobs:['Rental or turnover work']}],details:'Two rental houses on the same street. Weekly mowing and a turnover in January.',when:'As soon as possible',via:'Call',photos:0,status:'scheduled',note:'Walk-through Tuesday 9 AM'},
+ {id:'s3',sample:true,at:now-6*24*H,name:'Karen Ortiz',phone:'(615) 555-0119',email:'kortiz@example.com',town:'Watertown',picks:[{area:'Deck & patio',jobs:['Deck or porch']}],details:'Covered back porch, roughly 12 by 16.',when:'In the next few months',via:'Email',photos:2,status:'progress',note:'Framing done, roof panels next week'}
+];
+const STAT=[['new','New'],['scheduled','Scheduled'],['progress','In progress'],['done','Done']];
+let tab='new';
+const reqs=()=>{const st=load('mps-reqstate',{});return [...load('mps-requests',[]),...SAMPLES].map(r=>({...r,...(st[r.id]||{})}))};
+const setReq=(id,patch)=>{const st=load('mps-reqstate',{});st[id]={...(st[id]||{}),...patch};save('mps-reqstate',st)};
+const setRev=(id,patch)=>{const st=load('mps-revstate',{});st[id]={...(st[id]||{}),...patch};save('mps-revstate',st)};
+const ago=t=>{const m=Math.round((Date.now()-t)/6e4);return m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
+function renderOwners(){
+  const R=reqs(),V=reviews(),cust=new Map();
+  R.forEach(r=>{const k=r.phone.replace(/\D/g,'');const c=cust.get(k)||{name:r.name,phone:r.phone,email:r.email,town:r.town,jobs:0,sample:r.sample};c.jobs++;cust.set(k,c)});
+  const tabsDef=[...STAT.map(([k,l])=>[k,l,R.filter(r=>r.status===k).length]),['customers','Customers',cust.size],['reviews','Reviews',V.filter(v=>v.status==='pending').length]];
+  $('#tabs').innerHTML=tabsDef.map(([k,l,n])=>`<button class="tab" role="tab" data-t="${k}" aria-selected="${tab===k}">${l}<span class="n">${n}</span></button>`).join('');
+  let h='';
+  if(STAT.some(s=>s[0]===tab)){
+    const list=R.filter(r=>r.status===tab).sort((a,b)=>b.at-a.at);
+    h=list.length?list.map(r=>`<article class="ocard"><div class="ohead"><b>${esc(r.name)}</b><small>${r.sample?'<span class="sample">Sample</span> ':''}${ago(r.at)}</small></div>
+      <div class="ometa"><a href="tel:${esc(r.phone.replace(/[^\d+]/g,''))}">${esc(r.phone)}</a>${r.email?`<span>${esc(r.email)}</span>`:''}${r.town?`<span>${esc(r.town)}</span>`:''}<span>Prefers: ${esc(r.via)}</span><span>${esc(r.when)}</span>${r.photos?`<span>${r.photos} photo${r.photos>1?'s':''}</span>`:''}</div>
+      <div class="picked">${r.picks.map(x=>`<span>${esc(x.area)}${x.jobs.length?': '+esc(x.jobs.join(', ')):''}</span>`).join('')}</div>
+      ${r.details?`<p>${esc(r.details)}</p>`:''}
+      <div class="orow"><label class="f" style="display:flex;align-items:center;gap:8px">Status <select data-st="${r.id}">${STAT.map(([k,l])=>`<option value="${k}" ${r.status===k?'selected':''}>${l}</option>`).join('')}</select></label></div>
+      <label class="f">Notes for this job<textarea data-note="${r.id}" placeholder="Walk-through date, quote, materials">${esc(r.note||'')}</textarea></label></article>`).join(''):`<div class="empty">Nothing here right now.</div>`;
+  }else if(tab==='customers'){
+    h=[...cust.values()].map(c=>`<article class="ocard"><div class="ohead"><b>${esc(c.name)}</b><small>${c.sample?'<span class="sample">Sample</span> ':''}${c.jobs} request${c.jobs>1?'s':''}</small></div><div class="ometa"><span>${esc(c.phone)}</span>${c.email?`<span>${esc(c.email)}</span>`:''}${c.town?`<span>${esc(c.town)}</span>`:''}</div></article>`).join('');
+  }else{
+    h=V.sort((a,b)=>(a.status==='pending'?0:1)-(b.status==='pending'?0:1)).map(v=>`<article class="ocard"><div class="ohead"><b>${esc(v.name)}</b><small>${v.status==='pending'?'Waiting for you':v.status==='live'?'On the website':'Hidden'}</small></div>
+      ${v.stars?`<div class="stars">${'★'.repeat(v.stars)}</div>`:''}<p>${esc(v.text)}</p>
+      <div class="orow">${v.status!=='live'?`<button class="btn" data-rv="${v.id}" data-do="live">Show on website</button>`:`<button class="btn ghost" data-rv="${v.id}" data-do="hidden">Hide from website</button>`}
+      <label class="tgl"><input type="checkbox" data-fb="${v.id}" ${v.fb?'checked':''}>Post to Facebook too</label></div></article>`).join('')+
+      `<p class="note">On the live site a review bot posts each approved review to the website and to Facebook. In this preview the switches only change this page.</p>`;
+  }
+  $('#opanel').innerHTML=h;
+}
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b){tab=b.dataset.t;renderOwners()}});
+$('#opanel').addEventListener('change',e=>{const t=e.target;
+  if(t.dataset.st){setReq(t.dataset.st,{status:t.value});renderOwners()}
+  if(t.dataset.fb){setRev(t.dataset.fb,{fb:t.checked})}});
+$('#opanel').addEventListener('input',e=>{if(e.target.dataset.note)setReq(e.target.dataset.note,{note:e.target.value})});
+$('#opanel').addEventListener('click',e=>{const b=e.target.closest('[data-rv]');if(b){setRev(b.dataset.rv,{status:b.dataset.do});renderOwners();renderReviews()}});
+$('#toowners').addEventListener('click',()=>{location.hash='owners'});
+const PAGES=['home','project','about','reviews'];
+$('#lb').addEventListener('click',e=>{if(e.target.id==='lb')e.target.close()});
+function show(p){document.body.dataset.page=p;document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===p)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
+function route(){const h=location.hash.slice(1),o=h==='owners';document.body.classList.toggle('owners',o);
+  if(o){renderOwners();scrollTo(0,0);return}
+  if(PAGES.includes(h)||!h){show(h||'home');scrollTo(0,0);return}
+  if(!document.body.dataset.page)show('home');
+  const el=document.getElementById(h);if(el)el.scrollIntoView()}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;
+  if(a.dataset.pre){a.dataset.pre.split(',').forEach(id=>S.on.add(id));all()}
+  const h=a.getAttribute('href').slice(1);if(PAGES.includes(h)||h==='owners')return;
+  const el=document.getElementById(h);if(!el)return;e.preventDefault();
+  if(document.body.classList.contains('owners')){location.hash='home'}
+  el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+  if(h==='contact')setTimeout(()=>$('#reqform [name=name]')?.focus({preventScroll:true}),600)});
+addEventListener('hashchange',route);
+all();route();
+}
+</script>
+</body>
+</html>
